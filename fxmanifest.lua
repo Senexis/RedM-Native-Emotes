@@ -11,5 +11,8 @@ license "GNU GPL v3"
 
 client_scripts {
     'client/dataview.lua',
+    'client/config.lua',
+    'client/databinding.lua',
     'client/emotes.lua',
+    'client/debug.lua',
 }

@@ -1,3 +1,6 @@
+-- DataView implementation for binary data manipulation
+-- Based on work by gottfriedleibniz: https://github.com/gottfriedleibniz
+
 DataView = setmetatable({
     EndBig = ">",
     EndLittle = "<",
