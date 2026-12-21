@@ -3,6 +3,9 @@
 > [!IMPORTANT]
 > This documentation, much like the resource, is currently in a beta state and is not final. The data types, events, and triggers described in this documentation may change in future versions as the project evolves.
 
+> [!IMPORTANT]
+> This resource is in the process of being deprecated and is no longer being actively developed. See [Native Suite](https://github.com/Senexis/RedM-Native-Suite) for the new efforts.
+
 ## Overview
 
 Native Emotes is a RedM resource that provides a fully native implementation of the emotes UI for Red Dead Redemption 2 multiplayer servers. This resource allows developers to create custom emotes systems using the game's original emotes interface, complete with all the visual elements players expect from the authentic Red Dead experience.
